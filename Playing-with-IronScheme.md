@@ -97,7 +97,7 @@ Scheme has a dynamic type system. There is nothing in `factorial` that would mak
 
 Another issue with the above code snippet comes from the use of recursion. In each recursion step, the state of the stack needs to be preserved because the multiplication operation is deferred, and that leads to performance problems or a stack overflow. In an imperative programming language, we would initialize a variable to 1 and then iteratively multiply it by numbers in the range `(1, x)`. Something like:
 
-```scheme
+```csharp
 unsigned int factorial(unsigned int x)
 {
     unsigned int prod = 1;
